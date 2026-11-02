@@ -39,6 +39,16 @@
 
 Правило одно: **смотрите на строчку с разработчиком под названием**, а не на значок и не на название. Разработчик оригинального Happ — Flyfrog LLC.
 
+## Наше приложение для Android (реклама)
+
+Эти гайды ведёт команда ProxysVPN. Если вам нужен VPN, который ставится из Google Play и сам обновляется, — вот наш:
+
+- **Телефон и планшет:** [ProxysVPN в Google Play](https://play.google.com/store/apps/details?id=com.proxysvpn.app&referrer=utm_source%3Dgithub%26utm_campaign%3Dru-internet-guides). Разработчик в карточке — **Watafast LLC**; проверьте эту строку, как советуем выше.
+- **Если Google Play не открывается:** APK на нашем сайте — [proxysvpn.com/desktop](https://proxysvpn.com/desktop?utm_source=github&utm_campaign=ru-internet-guides).
+- **Телевизор на Android TV:** тот же APK, инструкция — [proxysvpn.com/tv](https://proxysvpn.com/tv?utm_source=github&utm_campaign=ru-internet-guides).
+
+Чем это отличается от Happ: Happ — только программа, серверы к нему нужно брать у какого-то сервиса. У нас приложение и серверы — от одной команды.
+
 ## Частые вопросы
 
 **Это значит, что Happ запрещён?** Нет. Пропала страница в магазине. Само приложение и его сайт работают.
@@ -49,4 +59,4 @@
 
 ---
 
-<sub>Раскрытие: эти гайды ведёт команда ProxysVPN. Наша подписка работает и в Happ, и в нашем собственном приложении. Его можно скачать с [proxysvpn.com/desktop](https://proxysvpn.com/desktop?utm_source=github&utm_campaign=ru-internet-guides). Если Happ вас устраивает, менять ничего не нужно.</sub>
+<sub>Раскрытие: эти гайды ведёт команда ProxysVPN, раздел «Наше приложение для Android» — реклама нашего сервиса. Остальные факты не зависят от неё и подтверждены ссылками. Если Happ вас устраивает, менять ничего не нужно.</sub>
