@@ -14,6 +14,7 @@
 | 14.03.2026 | В Москве в районах с перебоями мобильного интернета заработал «белый список» | [3DNews / Forbes](https://3dnews.ru/1138292/v-moskvezapustili-belie-spiski-saytov-v-period-otklyucheniya-interneta/amp) |
 | 21.03.2026 | Минцифры назвало фейком сообщения о белых списках для домашнего интернета | [ComNews](https://www.comnews.ru/content/244360/2026-03-23/2026-w13/1009/mincifry-oproverglo-podgotovku-belykh-spiskov-dlya-domashnego-interneta), [«Профиль»](https://profile.ru/news/society/sluhi-o-vvedenii-ogranichenij-i-belyh-spiskov-dlya-domashnego-interneta-oprovergli-v-mincifry-1837629/amp/) |
 | 05.2026 | В списке — более 500 российских сайтов и приложений, его расширяют | [BotHelp](https://bothelp.io/ru/blog/belye-spiski-interneta-v-rossii) |
+| 12.11.2026 | Список доступных при ограничениях сервисов — около 900 ресурсов и близок к техническому пределу, заявил министр Максут Шадаев | [WWW1](https://www1.ru/news/2026/11/12/rabotaiut-daze-pri-otkliucenii-mobilnogo-interneta-900-resursov-v-belom-spiske.html), со ссылкой на «Ведомости» и ТАСС |
 
 По данным Forbes, в списке есть Госуслуги, ФНС, «Яндекс», VK, Mail.ru, MAX, приложения нескольких банков, Ozon, Wildberries, 2ГИС, РЖД и крупные СМИ. Полного официального списка в открытом доступе нет.
 
